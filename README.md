@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0268-missing-number) |
@@ -443,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0096-unique-binary-search-trees) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -465,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/piratehunter-zoro1999/DSA_diaries/tree/master/0198-house-robber) |
